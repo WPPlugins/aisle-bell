@@ -1,0 +1,53 @@
+.aislebell-form {
+	margin: 1.25em 0;
+	padding: 1em 1.1em;
+	border: 1px solid #d0d7de;
+	border-left: 4px solid #0f766e;
+	border-radius: 6px;
+	max-width: 30rem;
+	background: #fbfdfd;
+}
+.aislebell-form[hidden] {
+	display: none;
+}
+.aislebell-form__title {
+	margin: 0;
+	font-weight: 700;
+}
+.aislebell-form__hint {
+	margin: 0.2em 0 0.8em;
+	font-size: 0.92em;
+	opacity: 0.85;
+}
+.aislebell-form__row {
+	display: flex;
+	gap: 0.5em;
+	flex-wrap: wrap;
+}
+.aislebell-form__row .aislebell-email {
+	flex: 1 1 12rem;
+	min-width: 0;
+}
+.aislebell-consent {
+	margin: 0.7em 0 0;
+	font-size: 0.88em;
+}
+.aislebell-consent label {
+	display: flex;
+	gap: 0.45em;
+	align-items: flex-start;
+}
+.aislebell-trap {
+	position: absolute !important;
+	left: -10000px !important;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+.aislebell-message {
+	margin: 0.7em 0 0;
+	color: #0a7a2f;
+}
+.aislebell-message.is-error {
+	color: #b32d2e;
+}

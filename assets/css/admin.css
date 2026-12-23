@@ -1,0 +1,50 @@
+.aislebell-admin .form-table th {
+	width: 240px;
+}
+.aislebell-health {
+	margin: 1em 0;
+	padding: 0.6em 0.9em;
+	background: #f0f6f5;
+	border-left: 4px solid #0f766e;
+}
+.aislebell-footer {
+	margin-top: 2em;
+	opacity: 0.85;
+}
+.aislebell-counts {
+	display: flex;
+	gap: 1.5em;
+	margin: 0.5em 0 0.8em;
+}
+.aislebell-counts strong {
+	font-size: 1.4em;
+	margin-right: 0.2em;
+}
+.aislebell-counts .is-confirmed strong {
+	color: #0f766e;
+}
+.aislebell-counts .is-failed strong {
+	color: #b32d2e;
+}
+.aislebell-health-line {
+	padding: 0.4em 0.7em;
+	border-left: 4px solid #0f766e;
+	background: #f6f7f7;
+}
+.aislebell-health-line.is-warning {
+	border-left-color: #dba617;
+	background: #fcf9e8;
+}
+.aislebell-actions .button {
+	margin-right: 0.5em;
+}
+.aislebell-log tr.is-failed td {
+	color: #b32d2e;
+}
+.aislebell-log tr.is-wave td:nth-child(2),
+.aislebell-log tr.is-sent td:nth-child(2) {
+	font-weight: 600;
+}
+.aislebell-panel h4 {
+	margin: 1.4em 0 0.5em;
+}

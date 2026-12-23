@@ -1,0 +1,735 @@
+# Copyright (C) 2026 Clever Hooks
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: AisleBell 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aisle-bell\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-12T04:57:39+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: aisle-bell\n"
+
+#. Plugin Name of the plugin
+#: aisle-bell.php
+#: src/admin/class-settings-page.php:47
+#: templates/admin/settings.php:17
+msgid "AisleBell – Back in Stock Alerts for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: aisle-bell.php
+msgid "Back-in-stock waitlists for WooCommerce that survive imports, page caching and small restocks: self-healing restock detection, stock-sized notification waves, delivery receipts and provable consent."
+msgstr ""
+
+#. Author of the plugin
+#: aisle-bell.php
+msgid "Clever Hooks"
+msgstr ""
+
+#. Author URI of the plugin
+#: aisle-bell.php
+msgid "https://cleverhooks.com"
+msgstr ""
+
+#: aisle-bell.php:90
+msgid "AisleBell needs WooCommerce. Activate WooCommerce and AisleBell will start watching your stock."
+msgstr ""
+
+#: src/admin/class-product-panel.php:36
+msgid "AisleBell: waitlist and delivery receipts"
+msgstr ""
+
+#: src/admin/class-product-panel.php:97
+#: src/admin/class-product-panel.php:146
+msgid "You are not allowed to do that."
+msgstr ""
+
+#. translators: %s: admin email address.
+#: src/admin/class-product-panel.php:130
+#, php-format
+msgid "Test email handed to your mail server for %s. Check that inbox (and spam). The result is in the delivery receipts below."
+msgstr ""
+
+#: src/admin/class-product-panel.php:135
+msgid "The test email could not be sent. The reason is in the delivery receipts below."
+msgstr ""
+
+#: src/admin/class-settings-page.php:37
+#: src/admin/class-settings-page.php:80
+msgid "Settings"
+msgstr ""
+
+#: src/admin/class-settings-page.php:38
+msgid "Pro add-on"
+msgstr ""
+
+#: src/channels/class-registry.php:26
+#: templates/admin/product-panel.php:101
+msgid "Email"
+msgstr ""
+
+#: src/class-plugin.php:96
+msgid "AisleBell needs WooCommerce. Install and activate WooCommerce first."
+msgstr ""
+
+#: src/class-plugin.php:97
+msgid "WooCommerce required"
+msgstr ""
+
+#: src/core/class-settings.php:29
+msgid "Tell me when it is back"
+msgstr ""
+
+#: src/core/class-settings.php:30
+msgid "you@example.com"
+msgstr ""
+
+#: src/core/class-settings.php:31
+msgid "Done. You will get one email from us when this is back on the shelf."
+msgstr ""
+
+#: src/core/class-settings.php:32
+msgid "Good news: you are already on the list for this item."
+msgstr ""
+
+#: src/core/class-settings.php:34
+msgid "Email me once when this item is back in stock. I can unsubscribe at any time."
+msgstr ""
+
+#. translators: 1: stock quantity, 2: minimum stock setting.
+#: src/delivery/class-dispatcher.php:138
+#, php-format
+msgid "Stock %1$d is below your minimum of %2$d"
+msgstr ""
+
+#. translators: %d: shoppers waiting.
+#: src/delivery/class-dispatcher.php:161
+#, php-format
+msgid "Emailing all %d waiting (stock not tracked)"
+msgstr ""
+
+#. translators: 1: wave size, 2: shoppers waiting, 3: units in stock.
+#: src/delivery/class-dispatcher.php:164
+#, php-format
+msgid "Emailing %1$d of %2$d waiting for %3$d in stock"
+msgstr ""
+
+#: src/delivery/class-dispatcher.php:346
+#: src/delivery/class-dispatcher.php:480
+msgid "The mail server did not accept the message"
+msgstr ""
+
+#: src/delivery/class-dispatcher.php:488
+msgid "Delivered to your mail server"
+msgstr ""
+
+#: src/delivery/class-email-confirm.php:38
+msgid "AisleBell: confirm waitlist"
+msgstr ""
+
+#: src/delivery/class-email-confirm.php:39
+msgid "Sent when double opt-in is on, so shoppers can confirm their waitlist request."
+msgstr ""
+
+#: src/delivery/class-email-confirm.php:55
+msgid "One click to join the {product_name} waitlist"
+msgstr ""
+
+#: src/delivery/class-email-confirm.php:64
+msgid "Please confirm"
+msgstr ""
+
+#. translators: %s: product name.
+#: src/delivery/class-email-confirm.php:103
+#: src/delivery/class-email-confirm.php:122
+#, php-format
+msgid "Someone (hopefully you) asked to be told when %s is back in stock. Confirm and we will email you once when it is available."
+msgstr ""
+
+#: src/delivery/class-email-confirm.php:107
+msgid "Yes, add me to the waitlist"
+msgstr ""
+
+#: src/delivery/class-email-confirm.php:108
+#: src/delivery/class-email-confirm.php:124
+msgid "If this was not you, ignore this email and nothing will happen."
+msgstr ""
+
+#: src/delivery/class-email-confirm.php:133
+#: src/delivery/class-email-restock.php:205
+msgid "Send this email"
+msgstr ""
+
+#: src/delivery/class-email-confirm.php:135
+#: src/delivery/class-email-restock.php:207
+msgid "On"
+msgstr ""
+
+#: src/delivery/class-email-confirm.php:139
+#: src/delivery/class-email-restock.php:211
+msgid "Subject line"
+msgstr ""
+
+#: src/delivery/class-email-confirm.php:145
+#: src/delivery/class-email-restock.php:219
+msgid "Heading"
+msgstr ""
+
+#: src/delivery/class-email-confirm.php:151
+#: src/delivery/class-email-restock.php:227
+msgid "Format"
+msgstr ""
+
+#: src/delivery/class-email-restock.php:31
+msgid "AisleBell: back in stock"
+msgstr ""
+
+#: src/delivery/class-email-restock.php:32
+msgid "Sent to shoppers on a waitlist when their item is available again."
+msgstr ""
+
+#: src/delivery/class-email-restock.php:49
+msgid "{product_name} is available again"
+msgstr ""
+
+#: src/delivery/class-email-restock.php:58
+msgid "It is back: {product_name}"
+msgstr ""
+
+#: src/delivery/class-email-restock.php:103
+msgid "The product no longer exists"
+msgstr ""
+
+#: src/delivery/class-email-restock.php:105
+msgid "This email is switched off in WooCommerce > Settings > Emails"
+msgstr ""
+
+#. translators: %s: product name.
+#: src/delivery/class-email-restock.php:129
+#: src/delivery/class-email-restock.php:178
+#, php-format
+msgid "You asked us to let you know when %s was available. It is in stock right now, and stock may be limited."
+msgstr ""
+
+#: src/delivery/class-email-restock.php:134
+msgid "See it in the store"
+msgstr ""
+
+#: src/delivery/class-email-restock.php:136
+msgid "This is the only email you will get about this item."
+msgstr ""
+
+#: src/delivery/class-email-restock.php:136
+msgid "Leave this waitlist"
+msgstr ""
+
+#: src/delivery/class-email-restock.php:185
+msgid "Leave this waitlist:"
+msgstr ""
+
+#. translators: %s: list of placeholders.
+#: src/delivery/class-email-restock.php:202
+#, php-format
+msgid "You can use: %s"
+msgstr ""
+
+#: src/delivery/class-send-log.php:153
+msgid "Restock detected"
+msgstr ""
+
+#: src/delivery/class-send-log.php:154
+msgid "Wave started"
+msgstr ""
+
+#: src/delivery/class-send-log.php:155
+msgid "Sent"
+msgstr ""
+
+#: src/delivery/class-send-log.php:156
+#: templates/admin/product-panel.php:27
+msgid "Failed"
+msgstr ""
+
+#: src/delivery/class-send-log.php:157
+msgid "Held for stock"
+msgstr ""
+
+#: src/delivery/class-send-log.php:158
+msgid "Test email"
+msgstr ""
+
+#: src/delivery/class-send-log.php:171
+msgid "admin edit"
+msgstr ""
+
+#: src/delivery/class-send-log.php:172
+msgid "REST API"
+msgstr ""
+
+#: src/delivery/class-send-log.php:173
+msgid "CSV import"
+msgstr ""
+
+#: src/delivery/class-send-log.php:174
+msgid "WP-CLI"
+msgstr ""
+
+#: src/delivery/class-send-log.php:175
+msgid "scheduled sync"
+msgstr ""
+
+#: src/delivery/class-send-log.php:176
+msgid "order/refund"
+msgstr ""
+
+#: src/delivery/class-send-log.php:177
+msgid "stock update"
+msgstr ""
+
+#: src/delivery/class-send-log.php:178
+msgid "self-healing check"
+msgstr ""
+
+#: src/delivery/class-send-log.php:179
+msgid "next wave"
+msgstr ""
+
+#: src/delivery/class-send-log.php:180
+msgid "manual"
+msgstr ""
+
+#: src/delivery/class-send-log.php:181
+msgid "dashboard"
+msgstr ""
+
+#: src/privacy/class-consent-receipt.php:83
+msgid "No consent checkbox was shown"
+msgstr ""
+
+#. translators: %s: date and time consent was given.
+#: src/privacy/class-consent-receipt.php:87
+#, php-format
+msgid "Agreed %s"
+msgstr ""
+
+#. translators: %s: date and time the signup was confirmed.
+#: src/privacy/class-consent-receipt.php:94
+#, php-format
+msgid "confirmed %s"
+msgstr ""
+
+#: src/privacy/class-personal-data.php:36
+#: src/privacy/class-personal-data.php:50
+msgid "AisleBell waitlists"
+msgstr ""
+
+#: src/privacy/class-personal-data.php:71
+msgid "Product"
+msgstr ""
+
+#: src/privacy/class-personal-data.php:75
+#: templates/admin/product-panel.php:103
+msgid "Status"
+msgstr ""
+
+#: src/privacy/class-personal-data.php:79
+#: templates/admin/product-panel.php:104
+msgid "Joined"
+msgstr ""
+
+#: src/privacy/class-personal-data.php:83
+msgid "Consent"
+msgstr ""
+
+#: src/privacy/class-personal-data.php:87
+msgid "Consent wording shown"
+msgstr ""
+
+#: src/privacy/class-personal-data.php:91
+#: templates/admin/product-panel.php:26
+msgid "Notified"
+msgstr ""
+
+#: src/privacy/class-personal-data.php:95
+msgid "Channel"
+msgstr ""
+
+#: src/privacy/class-personal-data.php:101
+msgid "Back-in-stock waitlists"
+msgstr ""
+
+#: src/privacy/class-personal-data.php:102
+msgid "Products you asked to be told about when back in stock."
+msgstr ""
+
+#: src/privacy/class-personal-data.php:138
+msgid "If you ask to be told when an out-of-stock product is available, we store your email address, the product, the time you asked, and a record of the consent wording you agreed to. We use it only to send that one notification."
+msgstr ""
+
+#: src/privacy/class-personal-data.php:139
+msgid "Requests are deleted automatically after the notification is sent (or after a set period), and you can leave any waitlist with the link in our emails. This data stays on our website and is not shared with third parties."
+msgstr ""
+
+#: src/storefront/class-form.php:47
+#: src/waitlist/class-subscribers.php:188
+msgid "We could not save your request. Please refresh the page and try again."
+msgstr ""
+
+#: src/storefront/class-form.php:48
+msgid "Saving…"
+msgstr ""
+
+#: src/storefront/class-guard.php:71
+#: src/storefront/class-guard.php:74
+#: src/storefront/class-guard.php:78
+msgid "This page has been open a while. Please try again."
+msgstr ""
+
+#: src/storefront/class-guard.php:81
+msgid "That was quick. Please wait a moment and try again."
+msgstr ""
+
+#: src/storefront/class-links.php:101
+msgid "You are on the list. We will email you once, as soon as it is back."
+msgstr ""
+
+#: src/storefront/class-links.php:102
+msgid "This link has already been used or has expired. If you still want updates, sign up again on the product page."
+msgstr ""
+
+#: src/storefront/class-links.php:105
+msgid "Done. You will not hear from us about this again."
+msgstr ""
+
+#: src/storefront/class-links.php:106
+msgid "We could not find that waitlist request. It may already have been removed."
+msgstr ""
+
+#: src/storefront/class-signup-endpoint.php:116
+msgid "Waitlists are paused on this store right now."
+msgstr ""
+
+#: src/storefront/class-signup-endpoint.php:130
+msgid "Too many tries from this connection. Please wait a few minutes."
+msgstr ""
+
+#: src/storefront/class-signup-endpoint.php:146
+msgid "That email address does not look right. Please check it."
+msgstr ""
+
+#: src/storefront/class-signup-endpoint.php:153
+msgid "We could not find that product."
+msgstr ""
+
+#: src/storefront/class-signup-endpoint.php:163
+msgid "Good news: this is in stock now, so you can order it straight away."
+msgstr ""
+
+#: src/storefront/class-signup-endpoint.php:168
+msgid "Please tick the box so we are allowed to email you."
+msgstr ""
+
+#: src/storefront/class-signup-endpoint.php:211
+msgid "Almost done: check your inbox and click the link to confirm."
+msgstr ""
+
+#: src/waitlist/class-subscribers.php:56
+msgid "That email address or product could not be used."
+msgstr ""
+
+#: templates/admin/product-panel.php:23
+msgid "Waiting"
+msgstr ""
+
+#: templates/admin/product-panel.php:24
+msgid "Awaiting confirmation"
+msgstr ""
+
+#: templates/admin/product-panel.php:25
+msgid "Sending"
+msgstr ""
+
+#: templates/admin/product-panel.php:28
+msgid "Left the list"
+msgstr ""
+
+#. translators: %d: number of overdue jobs.
+#: templates/admin/product-panel.php:45
+#, php-format
+msgid "%d AisleBell background job is overdue. WP-Cron may be switched off on this site; ask your host to run it, or check WooCommerce > Status > Scheduled Actions."
+msgid_plural "%d AisleBell background jobs are overdue. WP-Cron may be switched off on this site; ask your host to run it, or check WooCommerce > Status > Scheduled Actions."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: date/time.
+#: templates/admin/product-panel.php:50
+#, php-format
+msgid "Background jobs are running. Self-healing check last ran %s."
+msgstr ""
+
+#: templates/admin/product-panel.php:53
+msgid "The self-healing check has not run yet. It runs hourly once WooCommerce scheduled actions are processing."
+msgstr ""
+
+#. translators: %s: current admin's email address.
+#: templates/admin/product-panel.php:61
+#, php-format
+msgid "Send me a test (%s)"
+msgstr ""
+
+#: templates/admin/product-panel.php:65
+msgid "Export CSV with consent receipts"
+msgstr ""
+
+#: templates/admin/product-panel.php:69
+msgid "Delivery receipts"
+msgstr ""
+
+#: templates/admin/product-panel.php:71
+msgid "Nothing yet. When this product comes back in stock you will see what was detected, how many shoppers were emailed, and any failures with the reason."
+msgstr ""
+
+#: templates/admin/product-panel.php:75
+msgid "When"
+msgstr ""
+
+#: templates/admin/product-panel.php:76
+msgid "What"
+msgstr ""
+
+#: templates/admin/product-panel.php:77
+msgid "Via"
+msgstr ""
+
+#: templates/admin/product-panel.php:78
+msgid "Count"
+msgstr ""
+
+#: templates/admin/product-panel.php:79
+msgid "Detail"
+msgstr ""
+
+#: templates/admin/product-panel.php:95
+msgid "Waitlist"
+msgstr ""
+
+#: templates/admin/product-panel.php:97
+msgid "No one is waiting for this product."
+msgstr ""
+
+#: templates/admin/product-panel.php:102
+msgid "Option"
+msgstr ""
+
+#: templates/admin/product-panel.php:105
+msgid "Consent receipt"
+msgstr ""
+
+#: templates/admin/product-panel.php:120
+msgid "Showing the 20 most recent. The CSV has everyone."
+msgstr ""
+
+#: templates/admin/settings.php:20
+msgid "AisleBell sections"
+msgstr ""
+
+#. translators: 1: date/time, 2: products checked, 3: restocks recovered.
+#: templates/admin/settings.php:33
+#, php-format
+msgid "Self-healing check last ran %1$s: %2$d waitlisted items checked, %3$d missed restocks recovered."
+msgstr ""
+
+#: templates/admin/settings.php:40
+msgid "The self-healing check has not run yet. It runs hourly through WooCommerce scheduled actions."
+msgstr ""
+
+#: templates/admin/settings.php:47
+msgid "Signup form"
+msgstr ""
+
+#: templates/admin/settings.php:50
+msgid "Waitlists"
+msgstr ""
+
+#: templates/admin/settings.php:51
+msgid "Show the form on sold-out products and send restock emails"
+msgstr ""
+
+#: templates/admin/settings.php:54
+msgid "Product types"
+msgstr ""
+
+#: templates/admin/settings.php:56
+msgid "Simple products"
+msgstr ""
+
+#: templates/admin/settings.php:57
+msgid "Variable products (form appears when a sold-out option is picked)"
+msgstr ""
+
+#: templates/admin/settings.php:61
+msgid "Button text"
+msgstr ""
+
+#: templates/admin/settings.php:65
+msgid "Email placeholder"
+msgstr ""
+
+#: templates/admin/settings.php:69
+msgid "Thank-you message"
+msgstr ""
+
+#: templates/admin/settings.php:73
+msgid "Already-on-the-list message"
+msgstr ""
+
+#: templates/admin/settings.php:77
+msgid "The form works behind full-page caches: it fetches a short-lived token only when a shopper starts using it, and blocks bots with a hidden trap field and a rate limit. No CAPTCHA keys or outside services are needed."
+msgstr ""
+
+#: templates/admin/settings.php:79
+msgid "Consent and privacy"
+msgstr ""
+
+#: templates/admin/settings.php:82
+msgid "Consent checkbox"
+msgstr ""
+
+#: templates/admin/settings.php:83
+msgid "Shoppers must tick a box before joining"
+msgstr ""
+
+#: templates/admin/settings.php:86
+msgid "Consent wording"
+msgstr ""
+
+#: templates/admin/settings.php:89
+msgid "Every signup keeps a receipt of the exact wording shown and the time it was accepted. Editing this text creates a new version; older receipts keep pointing at the wording those shoppers saw."
+msgstr ""
+
+#: templates/admin/settings.php:93
+msgid "Double opt-in"
+msgstr ""
+
+#: templates/admin/settings.php:94
+msgid "Ask shoppers to confirm by email before they join"
+msgstr ""
+
+#: templates/admin/settings.php:97
+msgid "Delete finished requests after"
+msgstr ""
+
+#: templates/admin/settings.php:98
+msgid "days (notified, unsubscribed or failed; 0 keeps them)"
+msgstr ""
+
+#: templates/admin/settings.php:101
+msgid "Expire waiting requests after"
+msgstr ""
+
+#: templates/admin/settings.php:102
+msgid "days (0 keeps them until the item is back)"
+msgstr ""
+
+#: templates/admin/settings.php:105
+msgid "Leave-waitlist link removes"
+msgstr ""
+
+#: templates/admin/settings.php:108
+msgid "Just that product"
+msgstr ""
+
+#: templates/admin/settings.php:109
+msgid "Every waitlist for that email"
+msgstr ""
+
+#: templates/admin/settings.php:114
+msgid "Waitlist data is included in Tools > Export Personal Data and Tools > Erase Personal Data, and suggested wording is added to Settings > Privacy."
+msgstr ""
+
+#: templates/admin/settings.php:116
+msgid "Restock delivery"
+msgstr ""
+
+#: templates/admin/settings.php:119
+msgid "Only notify at"
+msgstr ""
+
+#: templates/admin/settings.php:120
+msgid "units in stock or more"
+msgstr ""
+
+#: templates/admin/settings.php:123
+msgid "Fair waves"
+msgstr ""
+
+#: templates/admin/settings.php:125
+msgid "Size each wave of emails to the stock that came back"
+msgstr ""
+
+#. translators: 1: number input for shoppers per unit, 2: number input for hours between waves.
+#: templates/admin/settings.php:142
+#, php-format
+msgid "Email %1$s shoppers per unit in stock, longest-waiting first. If stock is left, email the next wave after %2$s hours."
+msgstr ""
+
+#: templates/admin/settings.php:143
+msgid "Shoppers per unit"
+msgstr ""
+
+#: templates/admin/settings.php:144
+msgid "Hours between waves"
+msgstr ""
+
+#: templates/admin/settings.php:150
+msgid "Example: 3 units back, 200 waiting, 2 per unit: the 6 longest-waiting shoppers hear first. Nobody is dropped; anyone not reached stays on the list. Products that do not track stock quantity email everyone at once."
+msgstr ""
+
+#: templates/admin/settings.php:154
+msgid "Emails per background batch"
+msgstr ""
+
+#: templates/admin/settings.php:159
+msgid "Removing the plugin"
+msgstr ""
+
+#: templates/admin/settings.php:162
+msgid "Clean uninstall"
+msgstr ""
+
+#: templates/admin/settings.php:163
+msgid "Delete all AisleBell tables, settings and scheduled jobs when the plugin is deleted"
+msgstr ""
+
+#: templates/admin/settings.php:168
+msgid "Email subject lines and headings are under WooCommerce > Settings > Emails (AisleBell: back in stock, AisleBell: confirm waitlist)."
+msgstr ""
+
+#: templates/admin/settings.php:181
+msgid "About AisleBell Pro"
+msgstr ""
+
+#: templates/form.php:19
+msgid "Sold out for now"
+msgstr ""
+
+#: templates/form.php:20
+msgid "Leave your email and we will send one message when it is back."
+msgstr ""
+
+#: templates/form.php:27
+msgid "Leave this field empty"
+msgstr ""
+
+#: templates/form.php:31
+msgid "Email address"
+msgstr ""
+
+#: templates/public-message.php:26
+msgid "Back to the store"
+msgstr ""
